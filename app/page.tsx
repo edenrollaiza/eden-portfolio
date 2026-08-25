@@ -117,7 +117,7 @@ export default function Home() {
 
       <section className="build-process dark-section section-space"><div className="page-shell"><p className="eyebrow light">How I build</p><div className="process-grid">{['Understand', 'Shape', 'Build', 'Refine'].map((step, index) => <div key={step}><span>0{index + 1}</span><h3>{step}.</h3><p>{['Start with the people, goals, constraints, and real business need.','Turn ambiguity into structure, flows, priorities, and a clear product direction.','Create maintainable systems with careful engineering and thoughtful interfaces.','Test, learn, document, and improve what matters.'][index]}</p></div>)}</div></div></section>
 
-      <section className="currently page-shell section-space"><div><p className="eyebrow">Currently</p><h2>Growing the craft.</h2></div><div><p>Pursuing a Master of Science in Computer Science while deepening my work across full-stack engineering, AI-assisted development, workflow automation, and accessible digital product design.</p><Image src="/images/eden-travel.jpg" alt="Eden during a visit to Singapore" width={700} height={930} sizes="(max-width: 800px) 92vw, 42vw" /></div></section>
+      <section className="currently page-shell section-space"><div><p className="eyebrow">Currently</p><h2>Growing the craft.</h2></div><div><p>Pursuing a Master of Science in Computer Science while deepening my work across full-stack engineering, AI-assisted development, workflow automation, and accessible digital product design.</p><Image src="/images/eden-merlion.jpg" alt="Eden visiting the Merlion in Singapore" width={700} height={930} sizes="(max-width: 800px) 92vw, 42vw" /></div></section>
 
       <ContactCta />
     </main>
