@@ -32,8 +32,8 @@ export default function Home() {
       <section className="hero hero-fullbleed">
         <div className="hero-media">
           <Image
-            src="/images/eden-graduation.jpg"
-            alt="Eden Rollaiza Doldol standing on a staircase beside a textured green wall"
+            src="/images/eden-merlion.jpg"
+            alt="Eden Rollaiza Doldol visiting the Merlion in Singapore"
             fill
             priority
             sizes="100vw"
