@@ -10,7 +10,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link className="brand brand-mark" href="/" aria-label="Eden Rollaiza Doldol home">
-        <Image src="/images/erd-logo-tech.png" alt="" fill sizes="48px" priority />
+        <Image src="/images/erd-logo-transparent.png" alt="" fill sizes="64px" priority />
       </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         {links.map(([label, href]) => <Link key={label} href={href}>{label}</Link>)}
