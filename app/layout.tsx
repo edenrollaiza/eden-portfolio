@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'Eden Rollaiza Doldol — Software Engineer · Full Stack Developer',
     description: 'Building digital products where engineering meets design.',
     type: 'website',
-    images: [{ url: '/og.png', width: 1792, height: 1024, alt: 'Eden Rollaiza Doldol portfolio' }],
+    images: [{ url: '/og.png', width: 1734, height: 907, alt: 'Eden Rollaiza Doldol portfolio' }],
   },
   twitter: {
     card: 'summary_large_image',

@@ -140,6 +140,8 @@ function ToolMark({ name }: { name: string }) {
   const image = logoImages[name];
 
   if (image) {
+    // Brand SVGs come from Iconify so their official multicolor artwork stays intact.
+    // eslint-disable-next-line @next/next/no-img-element
     return <img className="tool-logo-image" src={image} alt="" aria-hidden="true" />;
   }
 

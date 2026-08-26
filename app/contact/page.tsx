@@ -1,4 +1,5 @@
 import { ContactForm } from '@/components/ContactForm';
+import { ContactLinks } from '@/components/ContactLinks';
 
 export default function ContactPage() {
   return (
@@ -18,31 +19,8 @@ export default function ContactPage() {
       <section className="contact-layout section-space">
         <div>
           <p className="micro">Direct contact</p>
-          <a className="contact-email" href="mailto:edenrollaiza@gmail.com">
-            edenrollaiza@gmail.com
-          </a>
-          <p className="micro">WhatsApp</p>
-          <a
-            className="contact-email"
-            href="https://wa.me/63687210725"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Message Eden on WhatsApp at +63 687 210 725"
-          >
-            +63 687 210 725
-          </a>
-          <a
-            className="text-link"
-            href="https://github.com/edenrollaiza"
-            target="_blank"
-            rel="noreferrer"
-          >
-            View GitHub <span aria-hidden="true">→</span>
-          </a>
-          <p className="contact-note">
-            LinkedIn can be added here once the profile URL is confirmed. Resume download
-            will appear when the PDF is available.
-          </p>
+          <ContactLinks />
+          <p className="contact-note">Choose the channel that works best for you. I usually respond fastest by email or WhatsApp.</p>
         </div>
 
         <ContactForm />

@@ -251,20 +251,14 @@ export default function Home() {
           <h2>Always learning.</h2>
         </div>
         <div className="education-layout">
-          <Link
-            className="education-visual image-reveal"
-            href="/about"
-            aria-label="Read more about my background"
-          >
+          <div className="education-visual image-reveal">
             <Image
               src="/images/eden-graduation-portrait.jpg"
               alt="Eden Rollaiza Doldol in graduation attire"
               fill
               sizes="(max-width: 900px) 92vw, 38vw"
             />
-            <span className="education-visual-chip">Graduation portrait</span>
-            <strong>Open background</strong>
-          </Link>
+          </div>
           <div className="education-copy">
             <p className="education-intro">
               My education gives me the foundation for building thoughtful, usable, and
@@ -304,21 +298,21 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="currently page-shell section-space">
-        <div className="currently-copy">
-          <p className="eyebrow">Currently</p>
-          <h2>Growing the craft.</h2>
-          <p>
-            Pursuing a Master of Science in Computer Science while deepening my work across full-stack engineering, AI-assisted development, workflow automation, and accessible digital product design.
-          </p>
-        </div>
-        <div className="currently-visual image-reveal">
+      <section className="currently currently-fullbleed section-space">
+        <div className="currently-visual currently-visual-wide image-reveal">
           <Image
             src="/images/eden-travel.jpg"
             alt="Eden Rollaiza Doldol seated in a garden beside a panda display"
             fill
             sizes="(max-width: 800px) 92vw, 42vw"
           />
+          <div className="currently-copy page-shell">
+            <p className="eyebrow light">Currently</p>
+            <h2>Growing the craft.</h2>
+            <p>
+              Pursuing a Master of Science in Computer Science while deepening my work across full-stack engineering, AI-assisted development, workflow automation, and accessible digital product design.
+            </p>
+          </div>
         </div>
       </section>
 

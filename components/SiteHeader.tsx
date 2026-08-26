@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 const links = [
   ['About', '/about'], ['Experience', '/experience'], ['Projects', '/projects'],
@@ -8,7 +9,9 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="site-header">
-      <Link className="brand" href="/" aria-label="Eden Rollaiza Doldol home">ERD.</Link>
+      <Link className="brand brand-mark" href="/" aria-label="Eden Rollaiza Doldol home">
+        <Image src="/images/erd-logo-tech.png" alt="" fill sizes="48px" priority />
+      </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         {links.map(([label, href]) => <Link key={label} href={href}>{label}</Link>)}
       </nav>
