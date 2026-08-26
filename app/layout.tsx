@@ -4,7 +4,7 @@ import { SiteHeader } from '@/components/SiteHeader';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://edenrollaiza-portfolio.bolt.host'),
+  metadataBase: new URL('https://eden-rollaiza-doldol.edenrollaizad.chatgpt.site'),
   title: 'Eden Rollaiza Doldol — Software Engineer · Full Stack Developer',
   description: 'Software Engineer and Full Stack Developer specializing in modern web applications, UI/UX design, graphic design, AI automation, and digital technology.',
   alternates: { canonical: '/' },
