@@ -250,15 +250,37 @@ export default function Home() {
           <p className="eyebrow">06 — Education</p>
           <h2>Always learning.</h2>
         </div>
-        <div className="education-list">
-          {education.map((item) => (
-            <article key={item.degree}>
-              <p className="micro">{item.date}</p>
-              <h3>{item.degree}</h3>
-              <p>{item.school}</p>
-              <span>{item.note}</span>
-            </article>
-          ))}
+        <div className="education-layout">
+          <Link
+            className="education-visual image-reveal"
+            href="/about"
+            aria-label="Read more about my background"
+          >
+            <Image
+              src="/images/eden-graduation-portrait.jpg"
+              alt="Eden Rollaiza Doldol in graduation attire"
+              fill
+              sizes="(max-width: 900px) 92vw, 38vw"
+            />
+            <span className="education-visual-chip">Graduation portrait</span>
+            <strong>Open background</strong>
+          </Link>
+          <div className="education-copy">
+            <p className="education-intro">
+              My education gives me the foundation for building thoughtful, usable, and
+              technically solid work.
+            </p>
+            <div className="education-list">
+              {education.map((item) => (
+                <article key={item.degree}>
+                  <p className="micro">{item.date}</p>
+                  <h3>{item.degree}</h3>
+                  <p>{item.school}</p>
+                  <span>{item.note}</span>
+                </article>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
